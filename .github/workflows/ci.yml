@@ -1,0 +1,28 @@
+name: Build and Test Tree-sitter Grammars
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+
+      - name: Set up dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y make gcc
+
+      - name: Run build script
+        run: ./scripts/build.sh
+
+      - name: Run grammar tests
+        run: ./tests/grammar_tests.sh

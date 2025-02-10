@@ -1,0 +1,20 @@
+
+#### `CONTRIBUTING.md`
+
+```markdown
+# Contributing to LangSitter
+
+We welcome contributions! Here's how you can help:
+
+## Adding a New Grammar
+
+1. Fork this repository.
+2. Clone the repository to your local machine.
+3. Navigate to the `grammars/` directory.
+4. Clone the Tree-sitter grammar repository you want to add.
+5. Make sure the grammar builds correctly by running `make` (or any language-specific build process).
+6. Open a pull request to the `main` branch.
+
+## Reporting Issues
+
+If you encounter any issues with a grammar or build process, please open an issue with the relevant details.
